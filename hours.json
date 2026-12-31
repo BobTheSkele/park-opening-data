@@ -1,1 +1,57 @@
-{"season":2027,"parks":{"KI":{"timestamp":1807970400,"checked":1798684758},"CedarPoint":{"timestamp":1809180000,"checked":1798684758}}}
+{
+  "parks": {
+    "CA": {
+      "checked": 1798685560,
+      "timestamp": 1804950000
+    },
+    "CGA": {
+      "checked": 1798685569,
+      "timestamp": 1806166800
+    },
+    "CW": {
+      "checked": 1798685581,
+      "timestamp": 1809266400
+    },
+    "CedarPoint": {
+      "checked": 1798685560,
+      "timestamp": 1809180000
+    },
+    "DL": {
+      "checked": 1798685579,
+      "timestamp": 1810306800
+    },
+    "DO": {
+      "checked": 1798685571,
+      "timestamp": 1809183600
+    },
+    "GAdv": {
+      "checked": 1798685577,
+      "timestamp": 1806157800
+    },
+    "GAm": {
+      "checked": 1798685589,
+      "timestamp": 1808580600
+    },
+    "KD": {
+      "checked": 1798685569,
+      "timestamp": 1805554800
+    },
+    "KI": {
+      "checked": 1798685560,
+      "timestamp": 1807970400
+    },
+    "NE": {
+      "checked": 1798685589,
+      "timestamp": 1807974000
+    },
+    "OG": {
+      "checked": 1798685585,
+      "timestamp": 1804953600
+    },
+    "OT": {
+      "checked": 1798685596,
+      "timestamp": 1802541600
+    }
+  },
+  "season": 2027
+}

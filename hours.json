@@ -1,55 +1,55 @@
 {
   "parks": {
     "CA": {
-      "checked": 1798743226,
+      "checked": 1798829729,
       "timestamp": 1804950000
     },
     "CGA": {
-      "checked": 1798743244,
+      "checked": 1798829740,
       "timestamp": 1806166800
     },
     "CW": {
-      "checked": 1798743273,
+      "checked": 1798829756,
       "timestamp": 1809266400
     },
     "CedarPoint": {
-      "checked": 1798743230,
+      "checked": 1798829730,
       "timestamp": 1809180000
     },
     "DL": {
-      "checked": 1798743272,
+      "checked": 1798829758,
       "timestamp": 1810306800
     },
     "DO": {
-      "checked": 1798743249,
+      "checked": 1798829742,
       "timestamp": 1809183600
     },
     "GAdv": {
-      "checked": 1798743264,
+      "checked": 1798829753,
       "timestamp": 1806157800
     },
     "GAm": {
-      "checked": 1798743295,
+      "checked": 1798829767,
       "timestamp": 1808580600
     },
     "KD": {
-      "checked": 1798743248,
+      "checked": 1798829742,
       "timestamp": 1805554800
     },
     "KI": {
-      "checked": 1798743227,
+      "checked": 1798829729,
       "timestamp": 1807970400
     },
     "NE": {
-      "checked": 1798743294,
+      "checked": 1798829769,
       "timestamp": 1807974000
     },
     "OG": {
-      "checked": 1798743282,
+      "checked": 1798829763,
       "timestamp": 1804953600
     },
     "OT": {
-      "checked": 1798743311,
+      "checked": 1798829776,
       "timestamp": 1802541600
     }
   },
